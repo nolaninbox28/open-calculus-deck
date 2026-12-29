@@ -1,13 +1,15 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-12-29
 
 - New deck: Calculus I::Derivatives (30 cards) — limit definition,
   power/product/quotient/chain rules, trig/exponential/log derivatives,
   differentiability vs. continuity, tangent lines, implicit and
   logarithmic differentiation. Markdown source plus generated TSV
-  (`decks/calculus-1/03-derivatives.md` / `.tsv`). Total deck: 90 cards.
-  The combined `calculus-1.tsv` is refreshed at the next release.
+  (`decks/calculus-1/03-derivatives.md` / `.tsv`).
+- Combined `decks/calculus-1/calculus-1.tsv` refreshed to the full
+  90-card set (Functions + Limits + Derivatives), so one import gets
+  every subdeck. Total deck: 90 cards.
 
 ## 0.1.0 — 2026-12-22
 

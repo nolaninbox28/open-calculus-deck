@@ -16,7 +16,7 @@ Most shared calculus decks are locked in binary `.apkg` files: you can't review 
 
 ## Use the decks in Anki (1 minute)
 
-1. Download a TSV from [`decks/calculus-1/`](decks/calculus-1/) — start with `calculus-1.tsv` for the Functions + Limits set, or grab `01-functions.tsv` / `02-limits.tsv` / `03-derivatives.tsv` per topic. (The combined file is refreshed at each release; per-topic files are always current.)
+1. Download a TSV from [`decks/calculus-1/`](decks/calculus-1/) — start with `calculus-1.tsv` for the full 90-card set (Functions + Limits + Derivatives), or grab `01-functions.tsv` / `02-limits.tsv` / `03-derivatives.tsv` per topic.
 2. In Anki, choose **File → Import** and select the file.
 3. Keep the defaults (the file's header tells Anki the separator, deck column, and tags column) and click **Import**.
 
