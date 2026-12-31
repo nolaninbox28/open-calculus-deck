@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0 — 2026-12-31
+
+- New deck: Calculus I::Applications of Derivatives (30 cards) — critical
+  points, Fermat/Extreme Value/Rolle/Mean Value theorems, first and second
+  derivative tests, concavity and inflection points, L'Hospital's rule,
+  motion, linearization and differentials, related rates, optimization, and
+  curve sketching. Markdown source plus generated TSV
+  (`decks/calculus-1/04-applications.md` / `.tsv`).
+- Combined `decks/calculus-1/calculus-1.tsv` refreshed to the full
+  120-card set, so one import gets every subdeck. Total deck: 120 cards.
+
 ## 0.2.0 — 2026-12-29
 
 - New deck: Calculus I::Derivatives (30 cards) — limit definition,
